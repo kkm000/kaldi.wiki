@@ -16,7 +16,7 @@ UBUNTU_CODENAME=bionic
 ```
 ```
 apt-get update
-apt-get install --no-install-recommends --no-install-suggests -y wget apt-transport-https
+apt-get install --no-install-recommends --no-install-suggests -y wget apt-transport-https ca-certificates
 echo 'deb [signed-by=/usr/share/keyrings/intel-sw-products.gpg] http://apt.repos.intel.com/mkl all main' > /etc/apt/sources.list.d/intel-mkl.list
 wget -qO - https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB | apt-key --keyring /usr/share/keyrings/intel-sw-products.gpg add -
 apt-get update
